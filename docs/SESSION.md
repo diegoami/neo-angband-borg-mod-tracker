@@ -13,7 +13,7 @@ authority; this map is not another task-state database.
 | Native C proposals | [neo-angband-tracker207](https://github.com/diegoami/neo-angband-tracker/issues/207) | neo-angband-tracker/.worktrees/angband-c/ | Independent C Borg/game source investigation lane in the same fork |
 | Faithful TS port | [port26](https://github.com/diegoami/neo-angband-borg-mod-tracker/issues/26) | neo-angband-borg-mod-tracker/ | Missing or incorrect port behavior against the declared C baseline |
 | Mandos consumer | [mandos36](https://github.com/diegoami/mandos/issues/36) | better-borg/ | Independent product, C-to-TS correction translation and verified adoption |
-| Native C consumer | [better-borg-c1](https://github.com/diegoami/better-borg-c/issues/1) | better-borg-c/ | Direct C application, measurement and carried/fixed adoption |
+| Native C consumer | [patched-borg-c1](https://github.com/diegoami/patched-borg-c/issues/1) | patched-borg-c/ | Direct C application, measurement and carried/fixed adoption |
 
 The parent coordinates five lanes across four component repositories. Native C
 proposals and Neo engine repairs share a fork but have separate bases, worktrees
@@ -31,7 +31,7 @@ Preserve their branches, profiles and mandos-lab-data.
 
 Canonical C Borg/C game and Neo engine defects belong to the engine/C tracker.
 A C defect copied faithfully is not a port omission. Mandos independently
-translates applicable C corrections into its TS derivative; better-borg-c
+translates applicable C corrections into its TS derivative; patched-borg-c
 applies C directly. Their own linked consumer issues carry application/testing
 and carried/fixed/patch-active states. Source issues do not acquire those labels.
 An accepted correction incorporated and normally checked here closes the original

@@ -30,7 +30,7 @@ node tools/zoo/run.mjs --bundle FRESH_BUILD/bundle.mjs \
 Use `flock /tmp/angband-validation.lock` for heavy local commands in the shared
 workspace. No large experiment is authorized by these commands.
 
-For native C, use an isolated checkout of better-borg-c at
+For native C, use an isolated checkout of patched-borg-c at
 fc9d97cb46aa0aaa27773e5c83a41ec395d515fc solely for its pinned measurement tools
 and archive of C e473720. `native-driver.py` checks those tool bytes against Git,
 then invokes the runner with observation-only birth/RNG additions in the
