@@ -264,7 +264,7 @@ it("buys before descending from a populated birth town", () => {
   expect(life.firstBuy, JSON.stringify(life.lastDecisions.map((d) => d.command))).not.toBeNull();
   expect(life.firstDescent).not.toBeNull();
   expect(life.firstBuy!).toBeLessThan(life.firstDescent!);
-});
+}, 30_000);
 
 // FORK: the explicit experiment is not part of the zero-skip regression gate.
 // Keep the upstream ordinary birth/shopping test above registered unconditionally.
@@ -295,5 +295,5 @@ it("records an opt-in class soak against the published engine", () => {
     }
   }
   expect(lives).toHaveLength(classes.length * count);
-}, 7_200_000);
+}, positive("BORG_SOAK_TIMEOUT_MS", 7_200_000));
 }

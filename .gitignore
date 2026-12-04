@@ -11,3 +11,4 @@ artifacts/
 
 # Shared agent entry is intentionally public for fork sessions
 !CLAUDE.md
+.scratch/
