@@ -88,3 +88,11 @@ fifteen book regressions. The current full contract is1363 passed/75 files,
 zero skips, in both ordinary and exact-source profiles. Required source
 CI43860178921 passed at464a155; the master landingb9beb64 has the identical
 tree. Runtime plugin and smoke receipts are in docs/PATCHES.md and checkpoint26.
+
+## Upstream beta.6 follow-up merge
+
+The merge of neostryder/neo-angband-mod-borg 6e092c6 adds the town-monster fear
+regression and the mutation-pair suite. The full contract is now 1387 passed/75
+files, zero skips, in both ordinary and exact-source profiles; the shared
+validator in tools/ci-profile.mjs and its controls enforce that count. The 1363
+count above remains the receipt for the earlier landing.
