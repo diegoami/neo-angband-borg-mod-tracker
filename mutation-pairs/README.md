@@ -12,6 +12,8 @@ PowerShell 7 (pwsh):
 node mutation-pairs/run-pairs.mjs
 ```
 
+The runner first requires `src/` to be identical to the reference commit 7eb4b78 (`git diff --exit-code 7eb4b78 -- src`), so it only runs from a checkout of that upstream commit, or a descendant whose `src/` is unchanged, such as upstream-master 6e092c6. This fork's master carries corrections to `src/` and is rejected on purpose. To run the matrix, check out upstream-master (or a worktree of it) and run the command there.
+
 The runner prints its table and writes [RESULTS.md](RESULTS.md) and [results.json](results.json). It exits nonzero when an expectation breaks or the matrix is incomplete. The spread is the original pass rate minus the twin pass rate on the reference source, in percentage points. These results describe the suite's scenarios and do not measure an outside worker.
 
 The default Vitest configuration runs every test except the mutation-pairs folder. Setting BORG_MUTATION_PAIRS=1 selects only the pair tests, and the runner sets it for its child processes. pnpm verify therefore excludes both the original and twin pair checks. The repository typecheck includes the pair tests and the fixture. Imports from pairs/<id>/ use ../../../src because the pair directories sit three levels below the repository root.
