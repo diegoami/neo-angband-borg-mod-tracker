@@ -49,11 +49,16 @@
    b9beb64ddc535326079feef9a43cfbde031a7531. It includes all six Neo514–519
    parity corrections AND carried-book value509. Its landing tree exactly
    matches validated source464a1555ca73cf662b522f020152faa9d1a2d465.
-   Keep upstream-master pristine at the vendor base622b2ba; upstream mod
+   Keep upstream-master pristine at the vendor base6e092c6 (fast-forwarded from
+   the beta.6 release 622b2ba on 2026-12-04); upstream mod
    PR113 and116–121 remain separate pending reviews, not missing fork fixes.
    Published beta.4 packages and source engined27ed50f remain unchanged.
-   Required ordinary/exact-source checks pass1363 tests without skips, and
-   Zoo smoke43861787363 passes18/18. Zoo issue137 owns the next SMALL90
+   Owned PR116 (merge75c5239) normally merged upstream6e092c6 into master:
+   the town-monster fear fix, the mutation-pair suite and dependency bumps; the
+   fork runtime version and carried corrections are unchanged. Required
+   ordinary/exact-source checks now pass1387 tests/75 files without skips (the
+   earlier landing receipt was1363), and Zoo smoke43861787363 passes18/18 on
+   the pre-merge landing. Zoo issue137 owns the next SMALL90
    proposal under RULES14; no direct1800 dispatch or implicit tier approval.
 
 9. Update issue/checkpoint at merge/stop. No new gameplay features, local lab
