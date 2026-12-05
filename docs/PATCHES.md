@@ -261,3 +261,37 @@ to close the upstream reports. No consumer/lab deployment is included.
 master landing and exact identity. The next proposal is small90 starts,
 then disjoint medium/big/full increments under written gates and owner go.
 The previous direct1800 dispatch and concurrency question are superseded.
+
+## Upstream mod master merged into fork master — 2026-12-04
+
+At the owner's request the upstream-master mirror moved by fast-forward from
+the beta.6 release 622b2ba to neostryder/neo-angband-mod-borg master
+6e092c67d4bace8fdf81901d1e1603e1c5eecb88 (eight commits, pure fast-forward, no
+merge, commit or force-push of ours). [Owned PR116](https://github.com/diegoami/neo-angband-borg-mod-tracker/pull/116)
+normally merged it into master at 75c5239ecd065383fb929188b63b83d611b65c96.
+
+Upstream content: Borg matches 4.2.6 town monster fear checks
+([neo-angband#501](https://github.com/neostryder/neo-angband/issues/501)) with
+its changelog note; a shopping-test timeout and BORG_SOAK_TIMEOUT_MS; twelve
+mutation pairs under mutation-pairs/ (excluded from the default test run; the
+runner works only from a checkout whose src matches reference commit 7eb4b78,
+so this fork's master is rejected by design); and four dependency bumps.
+Conflicts kept the fork README (the upstream README change is mirrored in
+docs/upstream-reference/README.md), both .gitignore and CHANGELOG entries, and
+the FORK-gated opt-in soak test with the upstream timeout. The beta.6.zoo.1
+version and all carried corrections are unchanged. The source-only fear fix
+arrives as a vendor change, not a fork correction; Mandos and patched-borg-c
+adopt it independently.
+
+Review follow-up e867872: the required-gate count moved to 1387 and .scratch/
+is excluded from test collection. The independent review also ran
+`pnpm verify` on Node 26.13.1. Required CI passed 1387 tests/75 files/zero skips in both
+ordinary and exact-source profiles, types, plugin currency, real truth-host
+and privacy/security, on the PR head and again on the merge commit. The
+committed plugin is 729.5KiB, SHA256
+18e60deaf82bf616987c834f3ed484b8d2db0121d708fd66bdbdcee3aa66acaa.
+
+Merge commit 38c078b carries Co-Authored-By and Claude-Session trailers
+contrary to RULES 7. It is published and preserved under RULES 6; the later
+commits have none. No runtime/lab deployment, consumer adoption or Zoo
+measurement is included, and upstream mod PR113 and116–121 stay separate.
